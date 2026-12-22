@@ -482,6 +482,11 @@
             padding: 0.85rem 1rem;
         }
 
+        .grid.one-time { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+        .one-time .price-card { padding: 2.25rem 1.5rem; }
+        @media (max-width: 1100px) { .grid.one-time { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 700px) { .grid.one-time { grid-template-columns: 1fr; gap: 2rem; } }
+
         .price-footnote {
             margin-top: 2.5rem;
             text-align: center;
@@ -811,7 +816,18 @@
             <h3 class="price-group-title">One-Time Cleanups</h3>
             <p class="price-group-note">Best when you have a messy list or export that needs fixing once.</p>
             <p class="price-group-note">Start with a one-time cleanup, then switch to a monthly plan if you’d like ongoing support.</p>
-            <div class="grid">
+            <div class="grid one-time">
+                <div class="price-card">
+                    <h4>Starter</h4>
+                    <p class="price-for">One small list, up to 1,000 records</p>
+                    <div class="price-amount">$175</div>
+                    <ul>
+                        <li>Duplicates found and merged</li>
+                        <li>Names, phones, dates and addresses standardized</li>
+                        <li>Clean file plus a short change summary</li>
+                    </ul>
+                    <button type="button" class="cta-btn js-open-audit">Get a Quote</button>
+                </div>
                 <div class="price-card">
                     <h4>Quick Fix</h4>
                     <p class="price-for">One spreadsheet or list, up to 10,000 records</p>
